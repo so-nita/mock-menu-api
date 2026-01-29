@@ -1,0 +1,174 @@
+[
+  {
+    "id": "menu-001",
+    "name": { "en": "Black White Coffee", "km": "កាហ្វេខ្មៅស" },
+    "category": { "en": "Coffee", "km": "កាហ្វេ" },
+    "sizesDisplay": { "en": "Small / Medium / Large", "km": "តូច / មធ្យម / ធំ" },
+    "description": { "en": "Classic black and white coffee", "km": "កាហ្វេខ្មៅសបែបបុរាណ" },
+    "longDescription": { "en": "A balanced blend of strong black coffee with creamy milk.", "km": "ការលាយបញ្ចូលរវាងកាហ្វេខ្លាំង និងទឹកដោះគោទន់" },
+    "imageUrl": "https://via.placeholder.com/300",
+    "section": "Beverages",
+    "prices": [
+      { "size": { "en": "Small", "km": "តូច" }, "price": { "en": "$2.00", "km": "៛8000" } },
+      { "size": { "en": "Medium", "km": "មធ្យម" }, "price": { "en": "$2.50", "km": "៛10000" } }
+    ],
+    "addons": [
+      { "addons": { "en": "Extra Milk", "km": "ទឹកដោះគោបន្ថែម" }, "prices": { "en": "$0.50", "km": "៛2000" } }
+    ],
+    "modifieritem": [
+      { "modifieritem": { "en": "Less Sugar", "km": "ស្ករតិច" } }
+    ]
+  },
+  {
+    "id": "menu-002",
+    "name": { "en": "Cocoa Coffee", "km": "កាហ្វេកាកាវ" },
+    "category": { "en": "Coffee", "km": "កាហ្វេ" },
+    "sizesDisplay": { "en": "Medium / Large", "km": "មធ្យម / ធំ" },
+    "description": { "en": "Coffee mixed with cocoa", "km": "កាហ្វេលាយកាកាវ" },
+    "longDescription": { "en": "Rich coffee flavor blended with smooth cocoa.", "km": "រសជាតិកាហ្វេខ្លាំងជាមួយកាកាវទន់" },
+    "imageUrl": "https://via.placeholder.com/300",
+    "section": "Beverages",
+    "prices": [
+      { "size": { "en": "Medium", "km": "មធ្យម" }, "price": { "en": "$2.80", "km": "៛11200" } }
+    ],
+    "addons": [],
+    "modifieritem": []
+  },
+  {
+    "id": "menu-003",
+    "name": { "en": "Matcha Latte", "km": "ម៉ាចាឡាតេ" },
+    "category": { "en": "Tea", "km": "តែ" },
+    "sizesDisplay": { "en": "Medium / Large", "km": "មធ្យម / ធំ" },
+    "description": { "en": "Smooth matcha latte", "km": "ម៉ាចាឡាតេទន់" },
+    "longDescription": { "en": "Premium matcha blended with milk for a creamy taste.", "km": "ម៉ាចាថ្នាក់ខ្ពស់លាយទឹកដោះគោ" },
+    "imageUrl": "https://via.placeholder.com/300",
+    "section": "Beverages",
+    "prices": [
+      { "size": { "en": "Medium", "km": "មធ្យម" }, "price": { "en": "$3.00", "km": "៛12000" } }
+    ],
+    "addons": [
+      { "addons": { "en": "Extra Matcha", "km": "ម៉ាចាបន្ថែម" }, "prices": { "en": "$0.70", "km": "៛2800" } }
+    ],
+    "modifieritem": [
+      { "modifieritem": { "en": "No Ice", "km": "មិនដាក់ទឹកកក" } }
+    ]
+  },
+
+  {
+    "id": "menu-004",
+    "name": { "en": "Chocolate Coconut", "km": "សូកូឡាដូង" },
+    "category": { "en": "Coffee", "km": "កាហ្វេ" },
+    "sizesDisplay": { "en": "Medium / Large", "km": "មធ្យម / ធំ" },
+    "description": { "en": "Chocolate blended with coconut flavor", "km": "សូកូឡាលាយរសជាតិដូង" },
+    "longDescription": { "en": "Rich chocolate combined with smooth coconut milk.", "km": "សូកូឡាខ្លាំងលាយទឹកដោះដូងទន់" },
+    "imageUrl": "https://via.placeholder.com/300",
+    "section": "Beverages",
+    "prices": [
+      { "size": { "en": "Medium", "km": "មធ្យម" }, "price": { "en": "$3.20", "km": "៛12800" } }
+    ],
+    "addons": [
+      { "addons": { "en": "Extra Coconut Milk", "km": "ទឹកដោះដូងបន្ថែម" }, "prices": { "en": "$0.60", "km": "៛2400" } }
+    ],
+    "modifieritem": [
+      { "modifieritem": { "en": "Less Sweet", "km": "ផ្អែមតិច" } }
+    ]
+  },
+  {
+    "id": "menu-005",
+    "name": { "en": "Chocolate Latte", "km": "សូកូឡាឡាតេ" },
+    "category": { "en": "Coffee", "km": "កាហ្វេ" },
+    "sizesDisplay": { "en": "Small / Medium / Large", "km": "តូច / មធ្យម / ធំ" },
+    "description": { "en": "Creamy chocolate latte", "km": "សូកូឡាឡាតេទន់" },
+    "longDescription": { "en": "Smooth espresso with chocolate and milk.", "km": "កាហ្វេអេសប្រេសូលាយសូកូឡា និងទឹកដោះគោ" },
+    "imageUrl": "https://via.placeholder.com/300",
+    "section": "Beverages",
+    "prices": [
+      { "size": { "en": "Small", "km": "តូច" }, "price": { "en": "$2.80", "km": "៛11200" } },
+      { "size": { "en": "Large", "km": "ធំ" }, "price": { "en": "$3.50", "km": "៛14000" } }
+    ],
+    "addons": [],
+    "modifieritem": [
+      { "modifieritem": { "en": "Extra Chocolate", "km": "សូកូឡាបន្ថែម" } }
+    ]
+  },
+  {
+    "id": "menu-006",
+    "name": { "en": "Testing", "km": "សាកល្បង" },
+    "category": { "en": "Special", "km": "ពិសេស" },
+    "sizesDisplay": { "en": "One Size", "km": "ទំហំតែមួយ" },
+    "description": { "en": "Test menu item", "km": "មុខម្ហូបសម្រាប់សាកល្បង" },
+    "longDescription": { "en": "Sample item used for testing purposes.", "km": "ធាតុសម្រាប់សាកល្បងប្រព័ន្ធ" },
+    "imageUrl": "https://via.placeholder.com/300",
+    "section": "Test",
+    "prices": [
+      { "size": { "en": "Standard", "km": "ស្តង់ដារ" }, "price": { "en": "$0.00", "km": "៛0" } }
+    ],
+    "addons": [],
+    "modifieritem": []
+  },
+  {
+    "id": "menu-007",
+    "name": { "en": "Matcha Coconut", "km": "ម៉ាចាដូង" },
+    "category": { "en": "Tea", "km": "តែ" },
+    "sizesDisplay": { "en": "Medium / Large", "km": "មធ្យម / ធំ" },
+    "description": { "en": "Matcha with coconut milk", "km": "ម៉ាចាលាយទឹកដោះដូង" },
+    "longDescription": { "en": "Premium matcha blended with creamy coconut milk.", "km": "ម៉ាចាថ្នាក់ខ្ពស់លាយទឹកដោះដូង" },
+    "imageUrl": "https://via.placeholder.com/300",
+    "section": "Beverages",
+    "prices": [
+      { "size": { "en": "Medium", "km": "មធ្យម" }, "price": { "en": "$3.30", "km": "៛13200" } }
+    ],
+    "addons": [],
+    "modifieritem": [
+      { "modifieritem": { "en": "No Sugar", "km": "មិនដាក់ស្ករ" } }
+    ]
+  },
+  {
+    "id": "menu-008",
+    "name": { "en": "Water", "km": "ទឹក" },
+    "category": { "en": "Drink", "km": "ភេសជ្ជៈ" },
+    "sizesDisplay": { "en": "Bottle", "km": "ដប" },
+    "description": { "en": "Pure drinking water", "km": "ទឹកស្អាតសម្រាប់ផឹក" },
+    "longDescription": { "en": "Fresh and clean bottled water.", "km": "ទឹកដបស្អាត និងត្រជាក់" },
+    "imageUrl": "https://via.placeholder.com/300",
+    "section": "Drinks",
+    "prices": [
+      { "size": { "en": "Bottle", "km": "ដប" }, "price": { "en": "$1.00", "km": "៛4000" } }
+    ],
+    "addons": [],
+    "modifieritem": []
+  },
+  {
+    "id": "menu-009",
+    "name": { "en": "Chocolate Set", "km": "ឈុតសូកូឡា" },
+    "category": { "en": "Dessert", "km": "បង្អែម" },
+    "sizesDisplay": { "en": "Set", "km": "ឈុត" },
+    "description": { "en": "Chocolate dessert set", "km": "ឈុតបង្អែមសូកូឡា" },
+    "longDescription": { "en": "A selection of chocolate-based desserts.", "km": "បង្អែមសូកូឡាចម្រុះ" },
+    "imageUrl": "https://via.placeholder.com/300",
+    "section": "Dessert",
+    "prices": [
+      { "size": { "en": "Set", "km": "ឈុត" }, "price": { "en": "$4.50", "km": "៛18000" } }
+    ],
+    "addons": [],
+    "modifieritem": []
+  },
+  {
+    "id": "menu-010",
+    "name": { "en": "Cocoa Coffee Coconut", "km": "កាហ្វេកាកាវដូង" },
+    "category": { "en": "Coffee", "km": "កាហ្វេ" },
+    "sizesDisplay": { "en": "Medium / Large", "km": "មធ្យម / ធំ" },
+    "description": { "en": "Cocoa coffee with coconut milk", "km": "កាហ្វេកាកាវលាយទឹកដោះដូង" },
+    "longDescription": { "en": "A tropical twist combining cocoa coffee and coconut milk.", "km": "រសជាតិបែបត្រូពិកលាយកាកាវ និងទឹកដោះដូង" },
+    "imageUrl": "https://via.placeholder.com/300",
+    "section": "Beverages",
+    "prices": [
+      { "size": { "en": "Large", "km": "ធំ" }, "price": { "en": "$3.80", "km": "៛15200" } }
+    ],
+    "addons": [
+      { "addons": { "en": "Extra Cocoa", "km": "កាកាវបន្ថែម" }, "prices": { "en": "$0.50", "km": "៛2000" } }
+    ],
+    "modifieritem": []
+  }
+]
+
